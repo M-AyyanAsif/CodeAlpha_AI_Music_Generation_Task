@@ -1,0 +1,9 @@
+# AI Music Generation Studio - Dependencies
+# ✅ Compatible with Python 3.10 - 3.13
+streamlit>=1.38.0
+torch>=2.4.0
+music21>=9.1.0
+numpy>=2.0.0
+
+# 💡 CPU-Only Optimization (Recommended to avoid CUDA/driver conflicts)
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
