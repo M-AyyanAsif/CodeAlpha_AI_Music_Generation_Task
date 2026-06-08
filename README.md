@@ -2,7 +2,11 @@
 
 A complete, interactive website application that uses Deep Learning (LSTM) to analyze MIDI music files and generate new, original musical compositions. Built with **PyTorch**, **Music21**, and **Streamlit**, and fully compatible with **Python 3.13**.
 
-<video src="assets/music.mp4" width="100%" controls></video>
+
+
+https://github.com/user-attachments/assets/3b85d507-fb56-4f17-af3d-1f603ce9517a
+
+
 
 ## ✨ Functions
 - 📁 **Drag & Drop MIDI Upload**: Accepts multiple `.mid`/`.midi` files
